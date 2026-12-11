@@ -4,10 +4,14 @@ Code for [Event-Grounded Sparse Autoencoders for Vision-Language-Action Policies
 
 Supports OpenVLA and OpenPI (pi0.5) on LIBERO.
 
-[Paper](https://arxiv.org/abs/2605.17204) · [Installation](#installation) · [Pipeline](#pipeline)
+[Paper](https://arxiv.org/abs/2605.17204) · [Poster](docs/assets/poster.jpg) · [Installation](#installation) · [Pipeline](#pipeline)
 
 <p align="center">
   <img src="docs/assets/pipeline.png" width="560" alt="Event-SAE pipeline">
+</p>
+
+<p align="center">
+  <img src="docs/assets/poster.jpg" width="720" alt="Event-SAE NeurIPS 2026 poster">
 </p>
 
 ## Installation
